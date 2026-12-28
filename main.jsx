@@ -3,18 +3,13 @@ import { createRoot } from 'react-dom/client';
 import './style.css';
 
 const links = [
-  ['Google', 'Google Review', import.meta.env.VITE_REVIEW_URL || 'https://www.google.com/maps/search/Turf+Score+100'],
+  ['Google', 'Google Review', import.meta.env.VITE_REVIEW_URL || 'https://search.google.com/local/writereview?placeid=ChIJHTRui8VnfDkRR1ETgTytpH8'],
   ['Instagram', 'Instagram', 'https://www.instagram.com/turfscore100?avpt=eng4c2NicHFuaDhs'],
   ['WhatsApp', 'WhatsApp', 'https://wa.me/917999856694']
 ];
 
 function Delivery() {
   return <div className="delivery" aria-hidden="true">
-    <svg width="0" height="0">
-      <filter id="isolate" colorInterpolationFilters="sRGB">
-        <feComponentTransfer><feFuncA type="linear" slope="5" intercept="-4"/></feComponentTransfer>
-      </filter>
-    </svg>
     <div className="bowler"><div className="player"/></div>
     <div className="batter"><div className="player"/></div>
     <div className="ball"/>

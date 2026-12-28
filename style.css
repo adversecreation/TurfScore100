@@ -3,7 +3,7 @@ body { margin:0; background:#031625; font-family:Arial,sans-serif; color:#fff9e7
 main {
   --cycle:4s;
   position:relative; isolation:isolate; overflow:hidden; min-height:max(100svh,550px);
-  background:linear-gradient(0deg,#00190fdb,#00182577 50%,#01152bea),url('/field.png') center/100% 100% no-repeat;
+  background:linear-gradient(0deg,#00190fdb,#00182577 50%,#01152bea),url('/field.webp') center/100% 100% no-repeat;
 }
 header { position:absolute; top:3%; width:100%; text-align:center; font-family:Impact,'Arial Narrow',Arial,sans-serif }
 h1,strong { margin:0; font-weight:1000; line-height:1; letter-spacing:-.055em; text-shadow:0 3px 5px #001022,0 0 18px #001022bb }
@@ -27,8 +27,8 @@ nav svg { width:1.32em; height:1.32em }
 .bowler { height:16%; bottom:48%; left:var(--far-end); translate:-50% 0; animation:run var(--cycle) infinite }
 .batter { height:min(35%,49vw); bottom:20%; right:4% }
 .player {
-  width:100%; height:100%; background:url('/players.png') 0 0 / 400% 200% no-repeat;
-  clip-path:inset(1.3% 2%); filter:url(#isolate);
+  width:100%; height:100%; background:url('/players.webp') 0 0 / 400% 200% no-repeat;
+  clip-path:inset(1.3% 2%);
   animation:bowl var(--cycle) steps(1,end) infinite;
 }
 .batter .player { background-position-y:100%; animation-name:swing }
